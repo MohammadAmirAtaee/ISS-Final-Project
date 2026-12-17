@@ -1,0 +1,203 @@
+/* Shared responsive fixes for every admin page. */
+
+.main-content {
+    min-width: 0;
+    max-width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+}
+
+.app {
+    height: 100vh;
+    height: 100dvh;
+}
+
+.admin-content {
+    min-width: 0;
+    width: 100%;
+}
+
+.table-wrap {
+    max-width: 100%;
+    -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 1024px) {
+    .header-left .hamburger {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        flex: 0 0 44px;
+        border: 1px solid rgba(11, 42, 74, 0.14);
+        border-radius: 10px;
+        background: #fff;
+        color: var(--primary);
+        position: relative;
+        z-index: 1060;
+    }
+
+    .hamburger-icon {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        width: 22px;
+        height: 22px;
+    }
+
+    .hamburger-icon span {
+        display: block;
+        width: 22px;
+        height: 2px;
+        border-radius: 2px;
+        background: currentColor;
+    }
+
+    .sidebar {
+        transform: translateX(100%);
+        width: min(280px, 85vw);
+        max-width: 100vw;
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .main-content {
+        margin-right: 0;
+    }
+
+    .main-content .admin-content [style*="grid-template-columns"] {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    .main-content .admin-content [style*="min-width:"] {
+        min-width: 0 !important;
+    }
+
+    .main-content .admin-content input,
+    .main-content .admin-content select,
+    .main-content .admin-content textarea {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-content table {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+    }
+
+    .main-content .admin-content .card,
+    .main-content .admin-content section {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .main-content .admin-content .page-head,
+    .main-content .admin-content .card-header,
+    .main-content .admin-content .form-actions,
+    .main-content .admin-content .filter-group,
+    .main-content .admin-content .page-head-actions {
+        flex-wrap: wrap;
+    }
+
+    .main-content .admin-content .page-head-actions > *,
+    .main-content .admin-content .form-actions > * {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 640px) {
+    .main-content .admin-content {
+        padding: 18px 12px 110px;
+    }
+
+    .main-content .admin-content [style*="grid-template-columns"] {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .main-content .admin-content .stats-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .main-content .admin-content .tabs {
+        max-width: 100%;
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    .main-content .admin-content .tab {
+        flex: 0 0 auto;
+    }
+
+    .main-content .admin-content .actions-cell,
+    .main-content .admin-content .page-head-actions,
+    .main-content .admin-content .form-actions {
+        gap: 8px;
+    }
+
+    .main-content .admin-content .actions-cell .btn,
+    .main-content .admin-content .page-head-actions .btn,
+    .main-content .admin-content .form-actions .btn {
+        flex: 1 1 130px;
+        justify-content: center;
+    }
+
+    .main-content .admin-content .modal,
+    .main-content .admin-content .modal-content {
+        width: calc(100vw - 24px);
+        max-width: calc(100vw - 24px);
+        max-height: calc(100dvh - 24px);
+        overflow-y: auto;
+    }
+}
+
+@media (max-width: 576px) {
+    .main-content {
+        padding: 10px;
+    }
+
+    .header {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 12px;
+        gap: 8px;
+    }
+
+    .header-left,
+    .header-right {
+        min-width: 0;
+        gap: 8px;
+    }
+
+    .header-left .date-badge {
+        padding: 4px 10px;
+        font-size: 0.72rem;
+    }
+
+    .main-content .admin-content .card {
+        padding: 16px 12px;
+    }
+
+    .main-content .admin-content .card-body,
+    .main-content .admin-content .card-head {
+        padding: 14px 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sidebar,
+    .main-content,
+    .hamburger-icon span {
+        transition-duration: 0.01ms !important;
+    }
+}

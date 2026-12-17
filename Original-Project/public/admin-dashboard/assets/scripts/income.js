@@ -1,0 +1,1 @@
+/* Income page: UI behavior only. Data is rendered by Laravel/Blade into HTML. */

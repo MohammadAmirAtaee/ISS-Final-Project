@@ -1,0 +1,647 @@
+/* ============================================================
+   Register Documents — Scoped Styles
+   ============================================================ */
+
+.document-page * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Vazir", "Segoe UI", Tahoma, sans-serif;
+}
+
+/* ⭐ چیدمان عمودی — A4 بالا، دکمه‌ها پایین */
+.document-page {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    direction: rtl;
+    min-height: 100vh;
+    gap: 20px;
+}
+
+.document-page .page {
+    background-color: #ffffff;
+    width: 210mm;
+    min-height: 297mm;
+    padding: 10mm 11mm 7mm 11mm;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    position: relative;
+    margin: 0 auto;
+}
+
+.document-page > form {
+    width: 100%;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+}
+
+.document-page .header-section {
+    text-align: center;
+    position: relative;
+    margin-bottom: 31px;
+    height: 110px;
+}
+
+.document-page .photo-box {
+    position: absolute;
+    top: 0;
+    width: 70px;
+    height: 88px;
+    border: 1px solid #aaa;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9px;
+    text-align: center;
+    line-height: 1.5;
+    cursor: pointer;
+    overflow: hidden;
+}
+.document-page .photo-box.right { right: 0; }
+.document-page .photo-box.left { left: 0; }
+.document-page .photo-box input { display: none; }
+.document-page .photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.document-page .header-center { padding-top: 5px; }
+.document-page .quran-text { font-size: 15px; font-weight: 500; margin-bottom: 25px; }
+.document-page .office-title {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    margin-top: 13px;
+    color: black;
+    margin-left: 22px;
+}
+.document-page .contact-info { font-size: 13px; margin-bottom: 8px; font-weight: 500; margin-left: 30px; }
+.document-page .doc-type-text { font-size: 13.5px; font-weight: bold; color: black !important; }
+
+.document-page .meta-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-size: 12px;
+    margin-bottom: 6px;
+    padding: 0 5px 2px 5px;
+    border-bottom: 1.5px solid black;
+}
+.document-page .meta-right { text-align: right; line-height: 1.6; }
+.document-page .meta-center { font-size: 11px; font-weight: bold; padding-bottom: 5px; width: 45%; }
+.document-page .meta-left { text-align: left; line-height: 1.6; }
+
+.document-page table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #000;
+    table-layout: fixed;
+}
+
+.document-page th,
+.document-page td {
+    border: 1px solid #000 !important;
+    padding: 0;
+    vertical-align: middle;
+    font-size: 12px;
+    background-clip: padding-box;
+}
+
+.document-page .header-cell {
+    background-color: #e2e2e2;
+    color: black;
+    font-weight: 400;
+    text-align: center;
+    padding: 6px;
+    font-size: 13px;
+}
+
+.document-page .label-cell {
+    background-color: #f2f2f2;
+    text-align: center;
+    padding: 4px;
+    font-size: 12px;
+}
+
+.document-page .party-father-cell,
+.document-page .tenant-father-cell { border: 1px solid #000 !important; }
+.document-page .tenant-father-cell { height: 106px; }
+
+.document-page .vertical-text {
+    text-align: center;
+    vertical-align: middle;
+    background-color: #f2f2f2;
+    border: 1px solid #000 !important;
+    background-clip: padding-box;
+    padding: 0;
+}
+
+.document-page .vertical-text span {
+    display: inline-block;
+    transform: rotate(-90deg);
+    white-space: nowrap;
+    margin: -20px;
+}
+
+.document-page td[rowspan] {
+    border: 1px solid #000 !important;
+    background-clip: padding-box;
+}
+
+.document-page input[type="text"],
+.document-page textarea {
+    border: none !important;
+    background: transparent;
+    font-family: "Vazir", Tahoma, sans-serif;
+    font-size: 13px;
+    color: #0000a0;
+    outline: none;
+    resize: none;
+    padding-right: 5px;
+}
+
+.document-page textarea.fill-cell {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 25px;
+    padding: 4px 6px;
+}
+
+.document-page .compact-row td,
+.document-page .compact-row .label-cell {
+    height: 24px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+.document-page .compact-row textarea.fill-cell {
+    height: 27px !important;
+    min-height: 18px !important;
+    padding-bottom: 2px;
+}
+
+.document-page .party-name-field textarea.fill-cell { min-height: 58px; }
+
+.document-page .current-residence-head-row { height: 33.33px; }
+.document-page .current-residence-head-row > th {
+    height: 33.33px !important;
+    min-height: 33.33px !important;
+    vertical-align: middle;
+}
+.document-page .current-residence-head-row > th.witness-title-cell {
+    height: auto !important;
+    min-height: 0 !important;
+    vertical-align: middle;
+    letter-spacing: 0.5px;
+    font-size: 13.5px;
+}
+
+.document-page .witness-compact { height: 10px !important; }
+.document-page .witness-compact td {
+    height: 10px !important;
+    padding: 0 !important;
+    border-top: none !important;
+    border-bottom: none !important;
+    border-right: 1px solid #000 !important;
+    border-left: 1px solid #000 !important;
+}
+
+.document-page .witness-columns-labels td.witness-col-head {
+    height: 46px !important;
+    padding: 2px 4px !important;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 12px;
+    background-color: #f2f2f2;
+    background-clip: padding-box;
+}
+
+.document-page .witness-textarea-group {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    min-height: 10px;
+}
+
+.document-page .witness-textarea {
+    flex: 1;
+    border: none !important;
+    background: transparent !important;
+    resize: none;
+    padding: 0 6px !important;
+    min-height: 10px !important;
+    height: 100% !important;
+    outline: none !important;
+    font-family: "Vazir", Tahoma, sans-serif;
+    font-size: 13px;
+    color: #0000a0;
+}
+
+.document-page .boundary-label {
+    width: 54px;
+    height: 33.33px;
+    padding: 2px 4px;
+    text-align: center;
+}
+
+.document-page .boundary-value { height: 21px; }
+.document-page .boundary-value input.fill-cell {
+    height: 21px;
+    min-height: 21px !important;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+
+.document-page .address-block {
+    padding: 5px 8px;
+    text-align: right;
+    vertical-align: top;
+}
+
+.document-page .address-stack {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100%;
+    height: 100%;
+}
+
+.document-page .address-main,
+.document-page .address-current { padding: 5px 8px; }
+
+.document-page .address-main .address-stack,
+.document-page .address-current .address-stack {
+    min-height: 150px;
+    max-height: none;
+    justify-content: space-between;
+}
+
+.document-page .address-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: -11px;
+}
+
+.document-page .fiexed-height { display: block !important; height: 20px; }
+.document-page .address-block input { flex: 1; min-width: 0; }
+
+.document-page .main-residence-row.price-row td,
+.document-page .main-residence-row.commission-row td,
+.document-page .main-residence-row.commission-row th {
+    height: 29.5px !important;
+    min-height: 29.5px !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    line-height: 1 !important;
+}
+
+.document-page .main-residence-row.price-row p,
+.document-page .main-residence-row.commission-row input.fill-cell {
+    height: 20px !important;
+    min-height: 20px !important;
+    margin: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    outline: none !important;
+    line-height: 2 !important;
+}
+
+.document-page .main-residence-row input[type="text"] {
+    outline: none !important;
+    line-height: 2 !important;
+}
+
+.document-page .property-count-row td {
+    height: 22px;
+    padding-top: 2px !important;
+    padding-bottom: 2px !important;
+}
+
+.document-page .inline-input {
+    text-align: center;
+    display: inline-block;
+}
+
+.document-page textarea.inline-input {
+    height: 18px;
+    min-height: 18px !important;
+    max-height: 18px;
+    padding: 0;
+    margin: 0;
+    vertical-align: middle;
+    overflow: hidden;
+    resize: none;
+}
+
+.document-page .checkbox-group {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 0 5px;
+    height: 100%;
+}
+
+.document-page .checkbox-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+    font-size: 12px;
+}
+
+/* رادیو به شکل مربع با تیک */
+.document-page .checkbox-group input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 13px;
+    height: 13px;
+    border: 1px solid #222;
+    background: transparent;
+    margin: 0;
+    position: relative;
+    vertical-align: middle;
+    border-radius: 0;
+    cursor: pointer;
+}
+
+.document-page .checkbox-group input[type="radio"]:checked::after {
+    content: "";
+    position: absolute;
+    right: 3px;
+    top: 0;
+    width: 4px;
+    height: 8px;
+    border: solid #111;
+    border-width: 0 1.5px 1.5px 0;
+    transform: rotate(45deg);
+}
+
+/* ============================================================
+   نوار دکمه‌های فرم
+   ============================================================ */
+
+.form-actions-bar {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 24px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    border: 1px solid #e2e9ef;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-actions-bar .btn-print,
+.form-actions-bar .btn-cancel,
+.form-actions-bar .btn-submit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 24px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease;
+    text-decoration: none;
+    min-height: 44px;
+    border: none;
+    white-space: nowrap;
+}
+
+.form-actions-bar .btn-print {
+    background: #ffffff;
+    color: #0d1f33;
+    border: 1.5px solid #0d1f33;
+}
+.form-actions-bar .btn-print:hover {
+    background: #0d1f33;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.form-actions-bar .btn-cancel {
+    background: #ffffff;
+    color: #6c757d;
+    border: 1.5px solid #6c757d;
+}
+.form-actions-bar .btn-cancel:hover {
+    background: #6c757d;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.form-actions-bar .btn-submit {
+    background: #176b3a;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(23, 107, 58, 0.3);
+}
+.form-actions-bar .btn-submit:hover {
+    background: #0e4f2a;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(23, 107, 58, 0.4);
+}
+.form-actions-bar .btn-submit:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ============================================================
+   PRINT — فقط فرم A4 چاپ شود
+   ============================================================ */
+
+@media print {
+    /* ۱. مخفی کردن همه چیزهای اضافی */
+    aside,
+    aside.sidebar,
+    .sidebar,
+    .admin-sidebar,
+    header,
+    header.header,
+    .header,
+    .admin-topbar,
+    .hamburger,
+    .date-badge,
+    .theme-toggle,
+    .logout-btn,
+    .btn-print,
+    .btn-submit,
+    .btn-cancel,
+    .form-actions-bar,
+    .edit-mode-banner,
+    .view-mode-banner,
+    .success-banner,
+    .document-form-utility,
+    .transaction-banner,      /* ⭐ جدید */
+    .modal-overlay,
+    .toast,
+    .overlay,
+    .save-bar,
+    .admin-footer,
+    nav,
+    footer,
+    .tabs {
+        display: none !important;
+    }
+
+    /* ۲. حذف مارجین و پدینگ layout */
+    html,
+    body {
+        width: 210mm !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #fff !important;
+        overflow: visible !important;
+        direction: rtl !important;
+        display: block !important;
+    }
+
+    .app,
+    .main-content,
+    #mainContent,
+    .admin-main,
+    .document-page {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 210mm !important;
+        height: auto !important;
+        overflow: visible !important;
+        background: #fff !important;
+        display: block !important;
+        position: static !important;
+        gap: 0 !important;
+    }
+
+    .document-page > form {
+        width: 210mm !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        overflow: visible !important;
+        background: #fff !important;
+    }
+
+    .document-form-utility {
+        display: none !important;
+    }
+
+    .document-page small {
+        display: none !important;
+    }
+
+    /* ۳. اسکرول‌بار مخفی شود */
+    ::-webkit-scrollbar {
+        display: none !important;
+        width: 0 !important;
+        height: 0 !important;
+    }
+    * {
+        scrollbar-width: none !important;
+        -ms-overflow-style: none !important;
+    }
+
+    /* ۴. فرم A4 */
+    .document-page .page {
+        width: 210mm !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        padding: 10mm 11mm 7mm 11mm !important;
+        margin: 0 !important;
+        position: relative !important;
+        box-shadow: none !important;
+        background: #fff !important;
+        direction: rtl !important;
+        overflow: visible !important;
+        page-break-inside: auto !important;
+        break-inside: auto !important;
+        page-break-after: auto !important;
+        break-after: auto !important;
+    }
+
+    /* ۵. رنگ‌ها در چاپ — سیاه و سفید */
+    * {
+        -webkit-print-color-adjust: economy !important;
+        print-color-adjust: economy !important;
+    }
+
+    /* ۶. جدول */
+    .main-content .document-page table {
+        display: table !important;
+        border-collapse: collapse !important;
+        border: 1px solid #000 !important;
+        width: 100% !important;
+        max-width: none !important;
+        overflow: visible !important;
+        white-space: normal !important;
+        direction: rtl !important;
+        page-break-inside: auto !important;
+        break-inside: auto !important;
+    }
+
+    .main-content .document-page table tr {
+        display: table-row !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+    }
+
+    .main-content .document-page table th,
+    .main-content .document-page table td {
+        display: table-cell !important;
+        white-space: normal !important;
+    }
+
+    .document-page table td,
+    .document-page table th,
+    .document-page .header-cell,
+    .document-page .label-cell,
+    .document-page .vertical-text,
+    .document-page .party-father-cell,
+    .document-page .tenant-father-cell {
+        border: 1px solid #000 !important;
+        background-clip: padding-box !important;
+    }
+
+    /* ۷. input و textarea */
+    .document-page input,
+    .document-page textarea {
+        color: #000 !important;
+        outline: none !important;
+    }
+
+    .document-page textarea {
+        resize: none !important;
+        overflow: hidden !important;
+        appearance: none;
+        -webkit-appearance: none;
+    }
+
+    /* ۸. صفحه A4 */
+    @page {
+        size: A4 portrait;
+        margin: 0;
+    }
+}

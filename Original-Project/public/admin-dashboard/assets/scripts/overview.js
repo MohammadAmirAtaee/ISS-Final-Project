@@ -1,0 +1,1 @@
+/* Overview page: all visible sample data lives in HTML/Blade. JS only handles UI provided by core.js. */
